@@ -10,8 +10,8 @@ export default function Counter()
     const incHandler = () => {
         //console.log('inc handler ',count);
         setCount(c=>c + 1);
-        setCount(c=>c + 1);
-        setCount(c=>c + 1);
+        /*setCount(c=>c + 1);
+        setCount(c=>c + 1);*/
         c++;
     }
     const decHandler = () => {
@@ -24,9 +24,9 @@ export default function Counter()
         <button onClick={incHandler}>+</button>
             <h3>{count}</h3>
         <button onClick={decHandler}>-</button>
-        <h1>Another {another}</h1>
+       {/* <h1>Another {another}</h1>
         <button onClick={()=>setAnother(another+2)}>
             Update Another
-        </button>
+        </button>*/}
     </div>)
 }

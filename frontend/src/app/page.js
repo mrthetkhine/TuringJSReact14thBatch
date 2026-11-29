@@ -17,6 +17,12 @@ import EventPropagation from "@/app/components/EventPropagation";
 import Counter from "@/app/components/Counter";
 import ObjectState from "@/app/components/ObjectState";
 import StateList from "@/app/components/StateList";
+import ReconDemo from "@/app/components/reconcilation/ReconDemo";
+import SamePosition from "@/app/components/reconcilation/SamePosition";
+import SamePositionPropertyChange from "@/app/components/reconcilation/SamePositionPropertyChange";
+import DifferentComponent from "@/app/components/reconcilation/DifferentComponent";
+import DifferntKey from "@/app/components/reconcilation/DifferntKey";
+import CounterWithReducer from "@/app/components/CounterWithReducer";
 
 export default function Home() {
     console.log('Home page ');
@@ -70,7 +76,13 @@ export default function Home() {
         <br/>
         <Counter/>*/}
         {/*<ObjectState/>*/}
-        <StateList/>
+        {/*<StateList/>*/}
+       {/* <ReconDemo/>*/}
+        {/*<SamePosition/>*/}
+        {/*<SamePositionPropertyChange/>*/}
+        {/*<DifferentComponent/>*/}
+       {/* <DifferntKey/>*/}
+        <CounterWithReducer/>
     </div>
   );
 }
