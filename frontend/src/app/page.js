@@ -23,6 +23,16 @@ import SamePositionPropertyChange from "@/app/components/reconcilation/SamePosit
 import DifferentComponent from "@/app/components/reconcilation/DifferentComponent";
 import DifferntKey from "@/app/components/reconcilation/DifferntKey";
 import CounterWithReducer from "@/app/components/CounterWithReducer";
+import TodoWithReducer from "@/app/components/reducer/TodoWithReducer";
+import WhyContext from "@/app/components/WhyContext";
+import ContextDemo from "@/app/components/ContextDemo";
+import TodoWithContext from "@/app/components/TodoWithContext";
+import WhyRef from "@/app/components/ref/WhyRef";
+import FocusInput from "@/app/components/ref/FocusInput";
+import CompRef from "@/app/components/ref/CompRef";
+import VideoPlayer from "@/app/components/effect/VideoPlayer";
+import EffectDemo from "@/app/components/effect/EffectDemo";
+import FetchTodo from "@/app/components/effect/FetchTodo";
 
 export default function Home() {
     console.log('Home page ');
@@ -82,7 +92,17 @@ export default function Home() {
         {/*<SamePositionPropertyChange/>*/}
         {/*<DifferentComponent/>*/}
        {/* <DifferntKey/>*/}
-        <CounterWithReducer/>
+      {/*  <CounterWithReducer/>*/}
+       {/* <TodoWithReducer/>*/}
+       {/* <WhyContext/>*/}
+       {/* <ContextDemo/>*/}
+       {/* <TodoWithContext/>*/}
+       {/* <WhyRef/>*/}
+       {/* <FocusInput/>*/}
+       {/* <CompRef/>*/}
+        {/*<VideoPlayer/>*/}
+        {/*<EffectDemo/>*/}
+        <FetchTodo/>
     </div>
   );
 }

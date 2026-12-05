@@ -20,7 +20,7 @@ function nextId()
     return id++;
 }
 
-function TodoItem({todo,onUpdate,onDelete}) {
+export function TodoItem({todo,onUpdate,onDelete}) {
     return <div>
         {
             todo.title
@@ -33,7 +33,7 @@ function TodoItem({todo,onUpdate,onDelete}) {
     </div>;
 }
 
-function TodoEntry({onAddTodo}) {
+export function TodoEntry({onAddTodo}) {
     let [newTitle,setNewTitle] = useState('');
 
     console.log('new title ',newTitle);
