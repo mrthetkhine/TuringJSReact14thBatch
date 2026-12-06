@@ -1,7 +1,8 @@
 import { useRef } from 'react';
+import useCustomRef from "@/app/components/hook/useCustomRef";
 
 export default function FocusInput() {
-    const inputRef = useRef(null);
+    const inputRef = useCustomRef(null);
 
     function handleClick() {
         inputRef.current.focus();

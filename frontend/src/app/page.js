@@ -33,6 +33,9 @@ import CompRef from "@/app/components/ref/CompRef";
 import VideoPlayer from "@/app/components/effect/VideoPlayer";
 import EffectDemo from "@/app/components/effect/EffectDemo";
 import FetchTodo from "@/app/components/effect/FetchTodo";
+import CleanUp from "@/app/components/effect/CleanUp";
+import FetchUser from "@/app/components/hook/FetchUser";
+import FilterableProductTableDemo from "@/app/components/FilterableProductTableDemo";
 
 export default function Home() {
     console.log('Home page ');
@@ -92,17 +95,22 @@ export default function Home() {
         {/*<SamePositionPropertyChange/>*/}
         {/*<DifferentComponent/>*/}
        {/* <DifferntKey/>*/}
-      {/*  <CounterWithReducer/>*/}
-       {/* <TodoWithReducer/>*/}
+
+
        {/* <WhyContext/>*/}
        {/* <ContextDemo/>*/}
        {/* <TodoWithContext/>*/}
        {/* <WhyRef/>*/}
-       {/* <FocusInput/>*/}
+      {/*  <FocusInput/>*/}
        {/* <CompRef/>*/}
         {/*<VideoPlayer/>*/}
         {/*<EffectDemo/>*/}
-        <FetchTodo/>
+      {/*  <FetchTodo/>*/}
+        {/*<CleanUp/>*/}
+        {/*<FetchUser/>*/}
+       {/*   <CounterWithReducer/>
+        <TodoWithReducer/>*/}
+        <FilterableProductTableDemo/>
     </div>
   );
 }

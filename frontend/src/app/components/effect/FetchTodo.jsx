@@ -1,15 +1,14 @@
 import {useEffect, useRef, useState} from "react";
+import useFetchUrl from "@/app/components/hook/fetchUrl";
 
 export default function FetchTodo(){
-    let [todos,setTodos]=useState([]);
-    useEffect(()=>{
-        fetch('https://jsonplaceholder.typicode.com/todos')
-            .then(res=>res.json())
-            .then(data=>{setTodos(data)});
-    },[]);
+    let [loading,data]= useFetchUrl('https://jsonplaceholder.typicode.com/todos');
     return(<div>
         {
-            todos.map(td=><div key={td.id}>
+            loading && <h1>Loading ...</h1>
+        }
+        {
+            data.map(td=><div key={td.id}>
                 {td.title}
             </div>)
         }

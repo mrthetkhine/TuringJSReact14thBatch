@@ -1,4 +1,5 @@
 import {useReducer} from "react";
+import useCustomReducer from "@/app/components/hook/useCustomReducer";
 /*
 action = {
     type:'INC'
@@ -36,7 +37,8 @@ const initialState={
 }
 export default function CounterWithReducer()
 {
-    const [state, dispatch] = useReducer(counterReducer, initialState);
+    //const [state, dispatch] = useReducer(counterReducer, initialState);
+    const [state, dispatch] = useCustomReducer(counterReducer, initialState);
     const incHandler=()=>{
         dispatch({
             type:"INC",

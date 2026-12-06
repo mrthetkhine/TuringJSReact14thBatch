@@ -1,5 +1,6 @@
 import {useReducer, useState} from "react";
 import {TodoEntry} from "@/app/components/StateList";
+import useCustomReducer from "@/app/components/hook/useCustomReducer";
 
 
 export function todoReducer(state,action)
@@ -87,7 +88,8 @@ function TodoItem({todo,onUpdate,onDelete}) {
 }
 export default function TodoWithReducer()
 {
-    const [state, dispatch] = useReducer(todoReducer, initialState);
+    //const [state, dispatch] = useReducer(todoReducer, initialState);
+    const [state, dispatch] = useCustomReducer(todoReducer, initialState);
     console.log('state ',state);
     const updateHandler = (todo)=>{
         console.log('onUpdate ',todo);
