@@ -36,6 +36,8 @@ import FetchTodo from "@/app/components/effect/FetchTodo";
 import CleanUp from "@/app/components/effect/CleanUp";
 import FetchUser from "@/app/components/hook/FetchUser";
 import FilterableProductTableDemo from "@/app/components/FilterableProductTableDemo";
+import TabDemo from "@/app/components/tab/TabDemo";
+import DataGridDemo from "@/app/components/datagrid/DataGridDemo";
 
 export default function Home() {
     console.log('Home page ');
@@ -110,7 +112,9 @@ export default function Home() {
         {/*<FetchUser/>*/}
        {/*   <CounterWithReducer/>
         <TodoWithReducer/>*/}
-        <FilterableProductTableDemo/>
+       {/* <FilterableProductTableDemo/>*/}
+        {/*<TabDemo/>*/}
+        <DataGridDemo/>
     </div>
   );
 }

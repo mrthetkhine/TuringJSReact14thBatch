@@ -1,0 +1,9 @@
+.header
+{
+    text-align: left;
+}
+th, td {
+    height: 28px;              /* sets height (row grows if content is taller) */
+    padding: 8px 12px;         /* adds breathing room around text */
+    border: 1px solid #cbd5e1; /* border around each cell */
+}

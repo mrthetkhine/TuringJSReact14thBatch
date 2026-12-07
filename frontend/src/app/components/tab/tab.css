@@ -1,0 +1,22 @@
+.tab-header
+{
+    text-align: center;
+    padding: 20px;
+    width:200px;
+    display: inline-block;
+    cursor: pointer;
+    border: 1px solid lightgray;
+}
+.active-tab
+{
+    font-weight: bold;
+    border-bottom: 2px solid green;
+}
+.tab-content
+{
+    width:100%;
+    padding:5px;
+    height:500px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}

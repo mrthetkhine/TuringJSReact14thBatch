@@ -25,18 +25,45 @@ function groupItemByCategory(items) {
 function FilterableProductTable()
 {
     const [items,setItems] = useState(initialState);
+    const onUpdate =(config)=>{
+        console.log('Config ',config);
+        let filterItem = initialState;
+        if(config.show){
+            filterItem = filterItem.filter(it=>it.stocked);
+        }
+        if(config.filter){
+            filterItem = filterItem.filter(it=>it.name.toLowerCase().includes(config.filter.toLowerCase()));
+        }
+        setItems(filterItem);
+    }
     return (<div>
-        <SearchBar/>
+        <SearchBar onUpdate={onUpdate}/>
         <ProductTable items={items}/>
     </div>)
 }
-function SearchBar()
+function SearchBar({onUpdate})
 {
+    const [filter,setFilter]=useState('');
+    const [show, setShow]=useState(false);
+    const changeHandler=(e)=>{
+        setFilter(e.target.value);
+        onUpdate({
+            filter:e.target.value,
+            show:show
+        });
+    }
+    const showOnChange=(e)=>{
+        setShow(e.target.checked);
+        onUpdate({
+            filter:filter,
+            show:e.target.checked
+        });
+    }
     return(<div>
-        <input type={"text"}/>
+        <input type={"text"} value={filter} onChange={changeHandler}/>
         <br/>
         <label>
-            <input type={"checkbox"}/>
+            <input type={"checkbox"} checked={show} onChange={showOnChange}/>
             Only show product in stocks
         </label>
 
@@ -68,7 +95,7 @@ function ProductTable({items})
 
 function ProductCategoryRow({items})
 {
-    console.log('ProductCategoryRow items ',items);
+    //console.log('ProductCategoryRow items ',items);
     return (<div>
         <div className={"product-category-header"}>
             {items[0].category}
