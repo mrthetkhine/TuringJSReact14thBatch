@@ -38,6 +38,13 @@ import FetchUser from "@/app/components/hook/FetchUser";
 import FilterableProductTableDemo from "@/app/components/FilterableProductTableDemo";
 import TabDemo from "@/app/components/tab/TabDemo";
 import DataGridDemo from "@/app/components/datagrid/DataGridDemo";
+import WhyHoc from "@/app/components/pattern/hoc/WhyHoc";
+import HocDemo from "@/app/components/pattern/hoc/HocDemo";
+import WhyRenderProp from "@/app/components/pattern/render-prop/WhyRenderProp";
+import RenderProp from "@/app/components/pattern/render-prop/RenderProp";
+import SimpleForm from "@/app/components/form-demo/SimpleForm";
+import ComplexForm from "@/app/components/form-demo/ComplexForm";
+import CustomFormDemo from "@/app/components/customform/CustomFormDemo";
 
 export default function Home() {
     console.log('Home page ');
@@ -114,7 +121,14 @@ export default function Home() {
         <TodoWithReducer/>*/}
        {/* <FilterableProductTableDemo/>*/}
         {/*<TabDemo/>*/}
-        <DataGridDemo/>
+       {/* <DataGridDemo/>*/}
+       {/* <WhyHoc/>*/}
+       {/* <HocDemo/>*/}
+        {/*<WhyRenderProp/>*/}
+       {/* <RenderProp/>*/}
+        {/*<SimpleForm/>*/}
+       {/* <ComplexForm/>*/}
+        <CustomFormDemo/>
     </div>
   );
 }
