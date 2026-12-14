@@ -11,6 +11,7 @@ export default function useCustomForm(defaultValue)
             ...state,
             [e.target.name]: e.target.value
         })
+        setErrors({});
     }
     function register(fieldName,validator)
     {
