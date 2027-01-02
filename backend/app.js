@@ -1,3 +1,4 @@
+const cors = require('cors');
 var createError = require('http-errors');
 var express = require('express');
 var path = require('path');
@@ -25,6 +26,9 @@ app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'jade');
 //console.log('customLogger ',customerLogger);
 //app.use(customerLogger);
+app.use(cors({
+    origin: [ 'http://localhost:8000'],
+}));
 app.use(logger('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));

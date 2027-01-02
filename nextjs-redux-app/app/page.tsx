@@ -32,6 +32,7 @@ export default function IndexPage() {
     {/*<ContainerTwo child={"Hello"}>
 
     </ContainerTwo>*/}
+    <h1>Home Page</h1>
     <TodoCount/>
     <TodoEntry/>
     <TodoWithRedux/>

@@ -1,7 +1,12 @@
 const todoService = require('./../services/TodoService');
 const Todo = require("../models/Todo");
 
+async function  delay(ms)
+{
+    await new Promise((resolve,reject)=>setTimeout(resolve,ms));
+}
 async function getAllTodos(req, res) {
+    //await delay(3000);
     let todos = await todoService.getAllTodos();
     res.json(todos);
 }
@@ -44,6 +49,7 @@ async function updateTodo(req, res) {
     }
 }
 async function deleteTodo(req, res) {
+    await delay(5000);
     let id = req.params.id;
 
     try

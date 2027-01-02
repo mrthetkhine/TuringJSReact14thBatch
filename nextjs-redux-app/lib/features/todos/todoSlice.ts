@@ -4,6 +4,7 @@ import type {PayloadAction} from "@reduxjs/toolkit";
 
 export interface Todo{
     id?:number;
+    _id?:string;
     title:string;
     completed:boolean;
 }
